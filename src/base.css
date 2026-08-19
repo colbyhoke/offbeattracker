@@ -1,0 +1,15 @@
+/* Page reset. The app's own colours live in App.jsx. */
+html, body, #root { margin: 0; padding: 0; min-height: 100%; }
+body { background: #1E1B24; }
+
+/* The handful of layout utilities the app uses. */
+.flex { display: flex; }
+.flex-wrap { flex-wrap: wrap; }
+.items-center { align-items: center; }
+.items-start { align-items: flex-start; }
+.items-baseline { align-items: baseline; }
+.justify-between { justify-content: space-between; }
+.justify-center { justify-content: center; }
+.gap-2 { gap: 8px; }
+.gap-3 { gap: 12px; }
+.gap-4 { gap: 16px; }
